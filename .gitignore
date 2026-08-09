@@ -1,0 +1,19 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+
+# Dépendances / build (si le projet évolue vers un bundler)
+node_modules/
+dist/
+.cache/
+
+# Environnement
+.env
+.env.*
+!.env.example
