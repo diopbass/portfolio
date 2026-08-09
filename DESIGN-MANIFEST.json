@@ -1,7 +1,7 @@
 {
   "schema": "open-design.design-manifest.v1",
   "title": "90166511-e219-467f-a7a2-64121a5e5cfc",
-  "entryFile": "portfolio-bassirou-diop.html",
+  "entryFile": "index.html",
   "sourceFiles": {
     "all": [
       "assets/ahloulquran.jpg",
@@ -15,11 +15,11 @@
       "assets/parkzone-onboarding.jpg",
       "assets/smartimport.jpg",
       "CV_Bassirou_Diop.pdf",
-      "portfolio-bassirou-diop.html",
+      "index.html",
       "PROJETS.md"
     ],
     "html": [
-      "portfolio-bassirou-diop.html"
+      "index.html"
     ],
     "css": [],
     "scriptsAndComponents": [],
@@ -40,7 +40,7 @@
   },
   "screens": [
     {
-      "file": "portfolio-bassirou-diop.html",
+      "file": "index.html",
       "role": "screen",
       "implementationNote": "Preserve visual hierarchy, responsive behavior, and interactive states from this screen."
     }
@@ -76,7 +76,7 @@
   },
   "tokens": {
     "source": [
-      "portfolio-bassirou-diop.html"
+      "index.html"
     ],
     "required": [
       "background",
@@ -95,7 +95,7 @@
   },
   "interactions": {
     "source": [
-      "portfolio-bassirou-diop.html"
+      "index.html"
     ],
     "requiredStates": [
       "default",
